@@ -6,30 +6,46 @@
 
 ## 🚀 About
 
-**WareIQ** is a smart warehouse operations and order fulfillment platform that helps warehouse teams monitor inventory, prioritize orders, detect bottlenecks, and make intelligent operational decisions.
+**WareIQ** is a smart warehouse operations and order fulfillment platform designed to help warehouse teams monitor operations, identify risks, and make better decisions.
+
+Unlike a basic inventory management system, WareIQ doesn't just display data. It analyzes warehouse conditions and provides actionable recommendations.
 
 **Monitor → Detect → Decide → Act**
 
 ## ✨ Key Features
 
-- 📦 Smart inventory & stock monitoring
-- 🛒 Intelligent order prioritization
-- 🔄 Smart inventory allocation
-- 👷 Picking & fulfillment management
-- ⚠️ Exception & damaged-item handling
-- 📊 Bottleneck & operational analytics
-- 🤖 WareIQ Intelligence
-- 🧠 Explainable decision recommendations
-- 🛒 Incoming order simulation
+- 📦 **Smart Inventory** — Stock monitoring, low-stock detection, and reorder recommendations
+- 🛒 **Order Intelligence** — Automatic priority scoring and SLA-risk detection
+- 🔄 **Smart Allocation** — Intelligent allocation of limited inventory based on order priority
+- 👷 **Fulfillment Management** — Track orders from picking to dispatch
+- ⚠️ **Exception Handling** — Detect and resolve damaged, missing, and insufficient-stock items
+- 📊 **Operational Analytics** — Identify fulfillment bottlenecks and performance trends
+- 🤖 **WareIQ Intelligence** — Ask questions about warehouse operations and receive actionable insights
+- 🛒 **Incoming Order Simulation** — Simulate an order arriving from an e-commerce platform
 
-## 🔄 Fulfillment Flow
+## 🔄 Fulfillment Workflow
 
-**Order Received → Priority → Inventory Check → Allocation → Picking → Packing → Quality Check → Dispatch**
+**Order Received → Priority Determined → Inventory Checked → Stock Allocated → Picking → Packing → Quality Check → Dispatch**
+
+## 🧠 Smart Decision Making
+
+WareIQ can recommend actions for situations such as:
+
+- An urgent order having insufficient inventory
+- Products approaching stockout
+- Orders at risk of missing their SLA
+- Bottlenecks in packing or fulfillment
+- Damaged items during quality checks
+- Optimizing warehouse picking routes
+
+### Example
+
+**Order requires 10 laptops → only 7 available → WareIQ detects the shortage → prioritizes the order → recommends allocation → searches alternate inventory → continues fulfillment.**
 
 ## 🛠️ Tech Stack
 
-**React • TypeScript • CSS • JavaScript • Google AI Studio**
+**React • TypeScript • JavaScript • CSS • Google AI Studio**
 
 ## 🎯 Hackathon Focus
 
-WareIQ goes beyond a basic CRUD application by making intelligent decisions for **inventory shortages, order prioritization, replenishment, picking optimization, bottlenecks, and exceptions.**
+WareIQ is designed to go beyond CRUD by combining **workflow automation, decision-making, optimization, exception handling, and operational intelligence** into one warehouse platform.
