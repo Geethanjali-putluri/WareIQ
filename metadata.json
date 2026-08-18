@@ -1,0 +1,6 @@
+{
+  "name": "WareIQ",
+  "description": "Smart Warehouse Operations & Decision Platform with real-time explainable business rules and operational intelligence",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@source "../app";
+@source "../components";
+@source "../context";
+@source "../hooks";
+@source "../lib";
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  background-color: #080B11;
+  color: #f1f5f9;
+  min-height: 100vh;
+}
