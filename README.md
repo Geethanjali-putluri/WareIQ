@@ -2,7 +2,7 @@
 
 > **Don't just manage your warehouse. Make it smarter.**
 
-🌐 **Live Demo:** https://ware-iq.ai.studio/
+🌐 **Live Demo:** https://ware-iq.vercel.app/
 
 ## 🚀 About
 
